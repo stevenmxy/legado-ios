@@ -1,3 +1,7 @@
+> **个人签名版** · [在 Mac 上安装到 iPhone Duo 和 iPad](docs/PERSONAL_INSTALL.md)
+>
+> 本仓库已预设个人版 Bundle ID。下方 TestFlight、IPA 和应用源由[上游项目](https://github.com/Aminark/legado-ios)提供，和本仓库的自签版本分别安装、分别保存数据。
+
 <div align="center">
 
 <img src="App/Assets.xcassets/BrandIcon.imageset/BrandIcon.png" width="112" height="112" alt="小浣熊阅读" />

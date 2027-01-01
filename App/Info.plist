@@ -4,7 +4,7 @@
 <dict>
     <key>NSUbiquitousContainers</key>
     <dict>
-        <key>iCloud.com.epiboly.legado</key>
+        <key>iCloud.com.stevenmxy.legado</key>
         <dict>
             <key>NSUbiquitousContainerIsDocumentScopePublic</key><true/>
             <key>NSUbiquitousContainerName</key><string>Legado</string>

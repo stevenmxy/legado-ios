@@ -1,0 +1,5 @@
+// Shared by Debug and Release. Keep the same ID across devices and updates.
+LEGADO_BUNDLE_ID = com.stevenmxy.legado
+
+// Optional local overrides, outside the source export and ignored by Git.
+#include? "../Signing.local.xcconfig"

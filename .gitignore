@@ -27,3 +27,10 @@ __pycache__/
 *.jks
 *.apk
 *.aab
+
+# Personal signing and local Xcode outputs
+*.local.xcconfig
+*.xcarchive/
+*.cer
+*.pfx
+*.provisionprofile

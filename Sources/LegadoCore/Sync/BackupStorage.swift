@@ -13,7 +13,7 @@ public struct DriveFolder: Codable, Equatable, Sendable {
     let name: String
     let id: UUID
 
-    static let containerID = "iCloud.com.epiboly.legado"
+    static let containerID = "iCloud.com.stevenmxy.legado"
     var isAutomatic: Bool { bookmark == nil }
 
     private init() {
